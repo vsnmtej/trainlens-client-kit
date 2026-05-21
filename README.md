@@ -11,9 +11,12 @@ any other open source license by this repository.
 
 This repository contains:
 
+- problem-based demos under `demos/`
 - minimal runnable examples under `examples/`
+- copy-paste integration recipes under `recipes/`
+- diagnostic runbooks under `runbooks/`
 - onboarding notebooks under `notebooks/`
-- a setup skill under `skills/trainlens-client-setup/`
+- setup and run-triage skills under `skills/`
 - short install and server smoke-test notes under `docs/`
 
 The TrainLens package is installed from PyPI as `trainlens-ai`. The Python
@@ -85,6 +88,16 @@ trainlens serve --logs-dir /data/trainlens --port 8765
 
 ## Examples
 
+Problem-based demo:
+
+```bash
+cd demos/gpu-idle
+trainlens run --logs-dir ./logs --project gpu-idle-demo --grad-diagnostics broken_train.py
+trainlens run --logs-dir ./logs --project gpu-idle-demo --grad-diagnostics fixed_train.py
+```
+
+Minimal examples:
+
 ```bash
 trainlens run --logs-dir ./logs --grad-diagnostics examples/basic_example.py
 trainlens run --logs-dir ./logs --grad-diagnostics examples/input-stall.py
@@ -111,6 +124,32 @@ trainlens run \
 If your environment wraps distributed launch differently, keep your existing
 launcher shape and only add TrainLens instrumentation or `trainlens run` where
 appropriate.
+
+## Recipes and Runbooks
+
+Copy-paste integration recipes:
+
+- `recipes/plain-pytorch.md`
+- `recipes/huggingface-trainer.md`
+- `recipes/ddp.md`
+
+Diagnostic runbooks:
+
+- `runbooks/gpu-underutilization.md`
+
+## Agent Skills
+
+Two optional skills are included for coding-agent workflows:
+
+- `skills/trainlens-client-setup/SKILL.md`: helps add TrainLens to a training
+  repository with a small, reviewable patch.
+- `skills/trainlens-run-triage/SKILL.md`: explains an existing TrainLens run
+  using evidence from API output, dashboard text, screenshots, or command
+  output.
+
+The triage skill is intentionally evidence-bound. It should say `unknown` when
+evidence is missing and should not ask for datasets, model weights, credentials,
+or private source code by default.
 
 ## Notebooks
 
