@@ -3,6 +3,12 @@
 Public client-facing setup materials for evaluating TrainLens in a training
 repository.
 
+The examples, notebooks, and setup notes in this repository are licensed under
+MIT. TrainLens itself, including the application, Python package, dashboard,
+container images, models, backend services, trademarks, and private source
+repositories, is proprietary software and is not licensed under MIT, Apache, or
+any other open source license by this repository.
+
 This repository contains:
 
 - minimal runnable examples under `examples/`
@@ -118,3 +124,6 @@ appropriate.
 The examples use synthetic data only. They do not include private datasets,
 model weights, credentials, benchmark infrastructure, or internal TrainLens
 source code.
+
+See `NOTICE.md` for the license boundary between this public client kit and the
+proprietary TrainLens product.

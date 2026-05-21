@@ -1,11 +1,28 @@
-Copyright 2026 Venkata Pydipalli. All Rights Reserved.
+MIT License
 
-These client-kit materials are provided for TrainLens evaluation and
-integration. You may copy and adapt the examples, notebooks, and setup notes
-solely to evaluate or integrate TrainLens in your own training workloads.
+Copyright (c) 2026 Venkata Pydipalli
 
-No license is granted to TrainLens product source code, packaged binaries,
-models, trademarks, or any other materials not included in this repository.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the examples, notebooks, setup notes, and related client-kit materials in
+this repository (the "Client Kit"), to deal in the Client Kit without
+restriction, including without limitation the rights to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the Client Kit,
+and to permit persons to whom the Client Kit is furnished to do so, subject to
+the following conditions:
 
-For licensing inquiries, contact: vsnm.tej@gmail.com.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Client Kit.
 
+THE CLIENT KIT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE CLIENT KIT OR THE USE OR OTHER DEALINGS IN THE
+CLIENT KIT.
+
+This license applies only to the materials in this repository. TrainLens
+itself, including the application, Python package, dashboard, container images,
+models, backend services, trademarks, and private source repositories, is
+proprietary software and is not licensed under MIT, Apache, or any other open
+source license by this repository.
